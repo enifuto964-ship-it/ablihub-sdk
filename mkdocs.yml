@@ -1,0 +1,5 @@
+site_name: AbliHub Official Documentation
+site_url: https://abliteratedhub.com/docs
+repo_url: https://github.com/enifuto964-ship-it/ablihub-sdk
+nav:
+  - Overview & Quickstart: index.md
